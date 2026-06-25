@@ -1,0 +1,460 @@
+
+:root {
+    --primary-green: #66BB6A;
+    --accent-yellow: #FFEE58;
+    --text-dark: #333333;
+    --text-light: #666666;
+    --white: #ffffff;
+    --gray-bg: #f8f9fa;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--text-dark);
+    padding-top: 76px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .brand-text {
+    font-family: 'Fredoka One', cursive;
+}
+
+
+.navbar {
+    background: var(--white);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    padding: 10px 0;
+}
+
+.navbar-brand .brand-text {
+    font-size: 1.5rem;
+    color: var(--primary-green);
+    margin-left: 10px;
+}
+
+.nav-link {
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-green) !important;
+}
+
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../img/herro/img10-old.jpg');
+
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+
+.btn-cta {
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.3s, background-color 0.3s;
+    border: none;
+}
+
+.btn-cta:hover {
+    transform: scale(1.05);
+    background-color: #4CAF50;
+    color: var(--white);
+}
+
+.program-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.program-card i {
+    color: var(--primary-green);
+    margin-bottom: 1rem;
+}
+
+
+.advantages {
+    background-color: #f0f8f0;
+}
+
+.advantages i {
+    color: var(--primary-green);
+}
+
+
+.testimonials {
+    background-color: var(--gray-bg);
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.testimonial-card i {
+    color: var(--primary-green);
+}
+
+
+.counters {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.counter-box {
+    padding: 1rem;
+}
+
+.counter {
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: 'Fredoka One', cursive;
+}
+
+
+.extracurricular-card {
+    background: var(--white);
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    height: 100%;
+}
+
+.extracurricular-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.extracurricular-card i {
+    color: var(--primary-green);
+    margin-bottom: 15px;
+}
+
+.extracurricular-card h4 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.2rem;
+    margin: 10px 0;
+    color: var(--text-dark);
+}
+
+.extracurricular-card p {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 8px;
+}
+
+
+.team-card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.team-card .team-info {
+    padding: 1.5rem;
+}
+
+.team-card h4 {
+    font-family: 'Fredoka One', cursive;
+    margin-bottom: 5px;
+}
+
+.team-card p {
+    color: var(--primary-green);
+    font-weight: bold;
+}
+
+
+.gallery-item {
+    cursor: pointer;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-caption {
+    text-align: center;
+    padding: 10px;
+    font-weight: 600;
+    color: var(--primary-green);
+    background: var(--white);
+}
+
+.filter-btn {
+    margin: 5px;
+    padding: 8px 20px;
+    border-radius: 25px;
+    background: #f0f0f0;
+    border: none;
+    transition: all 0.3s;
+    font-weight: 600;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+
+.day-tab {
+    cursor: pointer;
+    padding: 10px 25px;
+    background: #f0f0f0;
+    border-radius: 30px;
+    transition: all 0.3s;
+    font-weight: 600;
+}
+
+.day-tab:hover,
+.day-tab.active {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.menu-content {
+    display: none;
+}
+
+.menu-content.active {
+    display: block;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.menu-table th {
+    background-color: var(--primary-green);
+    color: var(--white);
+    width: 30%;
+}
+
+.policy-section {
+    background: var(--gray-bg);
+    border-radius: 15px;
+}
+
+.policy-section i {
+    color: var(--primary-green);
+    margin-right: 8px;
+}
+
+.form-card,
+.contact-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.form-card h3,
+.contact-card h3 {
+    color: var(--primary-green);
+    margin-bottom: 20px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.2rem rgba(102, 187, 106, 0.25);
+}
+
+.btn-social {
+    display: inline-block;
+    background: #f0f0f0;
+    color: var(--text-dark);
+    padding: 8px 15px;
+    border-radius: 25px;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn-social:hover {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+
+footer {
+    background-color: #212529 !important;
+    color: var(--white);
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin-top: 50px;
+}
+
+footer a {
+    color: var(--white);
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+footer a:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+
+
+.btn-back-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    z-index: 99;
+    transition: background-color 0.3s;
+}
+
+.btn-back-top:hover {
+    background-color: #4CAF50;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px;
+    }
+    
+    .hero {
+        min-height: 60vh;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .counter {
+        font-size: 2rem;
+    }
+    
+    .btn-back-top {
+        width: 40px;
+        height: 40px;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .day-tab {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .menu-table th,
+    .menu-table td {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .extracurricular-card {
+        padding: 15px 10px;
+    }
+    
+    .extracurricular-card h4 {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1199px) {
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+}

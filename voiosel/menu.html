@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grădinița Voioșel | Meniu</title>
+    <meta name="description"
+        content="Meniul săptămânal al Grădiniței Voioșel - preparate sănătoase și gustoase pentru copii.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.ico">
+    <style>
+        .food-icon {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 0 5px;
+            transition: transform 0.3s;
+        }
+
+        .food-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .food-gallery {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="img/logo/img1.png" alt="Logo" height="50"><span
+                    class="brand-text">Voioșel</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+                    <li class="nav-item"><a class="nav-link" href="programs.html">Programe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Echipa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Meniu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-5 mt-5">
+        <div class="container">
+            <h1 class="text-center mb-4">Meniu zilnic</h1>
+
+            <!-- Galerie mici cu poze cu mâncare -->
+            <div class="food-gallery text-center">
+                <h4 class="mb-3">🍽️ Preparatele noastre</h4>
+                <div class="d-flex justify-content-center flex-wrap">
+                    <img src="img/menu/img17.jpg" alt="Mic dejun" class="food-icon"
+                        onerror="this.src='https://placehold.co/60x60/66BB6A/white?text=🍳'">
+                    <img src="img/menu/img18.jpg" alt="Gustare" class="food-icon"
+                        onerror="this.src='https://placehold.co/60x60/FFEE58/333?text=🍎'">
+                    <img src="img/menu/img19.jpg" alt="Prânz" class="food-icon"
+                        onerror="this.src='https://placehold.co/60x60/66BB6A/white?text=🍲'">
+                    <img src="img/menu/img20.jpg" alt="Gustare" class="food-icon"
+                        onerror="this.src='https://placehold.co/60x60/FFEE58/333?text=🍪'">
+                    <img src="img/menu/img21.jpg" alt="Cină" class="food-icon"
+                        onerror="this.src='https://placehold.co/60x60/66BB6A/white?text=🍳'">
+                </div>
+                <p class="mt-2 text-muted small">Mese sănătoase și gustoase pentru copii</p>
+            </div>
+
+            <div class="day-tabs d-flex justify-content-center flex-wrap gap-2 mb-4">
+                <div class="day-tab active" data-day="luni">📅 Luni</div>
+                <div class="day-tab" data-day="marti">📅 Marți</div>
+                <div class="day-tab" data-day="miercuri">📅 Miercuri</div>
+                <div class="day-tab" data-day="joi">📅 Joi</div>
+                <div class="day-tab" data-day="vineri">📅 Vineri</div>
+            </div>
+
+            <div id="luniMenu" class="menu-content active">
+                <table class="menu-table">
+                    <tr>
+                        <th>🍳 Mic dejun</th>
+                        <td>Lapte cu cereale + fructe</td>
+                    </tr>
+                    <tr>
+                        <th>🍎 Gustare</th>
+                        <td>Iaurt + biscuiți</td>
+                    </tr>
+                    <tr>
+                        <th>🍲 Prânz</th>
+                        <td>Ciorbă de pui + piure cu pește</td>
+                    </tr>
+                    <tr>
+                        <th>🍪 Gustare</th>
+                        <td>Pâine cu unt și miere</td>
+                    </tr>
+                    <tr>
+                        <th>🍳 Cină</th>
+                        <td>Omletă cu brânză</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="martiMenu" class="menu-content">
+                <table class="menu-table">
+                    <tr>
+                        <th>🍳 Mic dejun</th>
+                        <td>Pâine cu gem + ceai</td>
+                    </tr>
+                    <tr>
+                        <th>🍎 Gustare</th>
+                        <td>Măr ras</td>
+                    </tr>
+                    <tr>
+                        <th>🍲 Prânz</th>
+                        <td>Ciorbă de legume + paste</td>
+                    </tr>
+                    <tr>
+                        <th>🍪 Gustare</th>
+                        <td>Chec de casă</td>
+                    </tr>
+                    <tr>
+                        <th>🍳 Cină</th>
+                        <td>Budincă de orez</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="miercuriMenu" class="menu-content">
+                <table class="menu-table">
+                    <tr>
+                        <th>🍳 Mic dejun</th>
+                        <td>Omletă cu cașcaval</td>
+                    </tr>
+                    <tr>
+                        <th>🍎 Gustare</th>
+                        <td>Banana</td>
+                    </tr>
+                    <tr>
+                        <th>🍲 Prânz</th>
+                        <td>Ciorbă de perișoare + mămăligă</td>
+                    </tr>
+                    <tr>
+                        <th>🍪 Gustare</th>
+                        <td>Prăjitură cu mere</td>
+                    </tr>
+                    <tr>
+                        <th>🍳 Cină</th>
+                        <td>Sandwich cu șuncă</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="joiMenu" class="menu-content">
+                <table class="menu-table">
+                    <tr>
+                        <th>🍳 Mic dejun</th>
+                        <td>Cereale cu lapte</td>
+                    </tr>
+                    <tr>
+                        <th>🍎 Gustare</th>
+                        <td>Pere</td>
+                    </tr>
+                    <tr>
+                        <th>🍲 Prânz</th>
+                        <td>Supă de găluște + piept de pui</td>
+                    </tr>
+                    <tr>
+                        <th>🍪 Gustare</th>
+                        <td>Covrigei</td>
+                    </tr>
+                    <tr>
+                        <th>🍳 Cină</th>
+                        <td>Clătite cu gem</td>
+                    </tr>
+                </table>
+            </div>
+            <div id="vineriMenu" class="menu-content">
+                <table class="menu-table">
+                    <tr>
+                        <th>🍳 Mic dejun</th>
+                        <td>Pâine cu cremă de ciocolată</td>
+                    </tr>
+                    <tr>
+                        <th>🍎 Gustare</th>
+                        <td>Struguri</td>
+                    </tr>
+                    <tr>
+                        <th>🍲 Prânz</th>
+                        <td>Ciorbă de burtă + cartofi cu șnițel</td>
+                    </tr>
+                    <tr>
+                        <th>🍪 Gustare</th>
+                        <td>Biscuiți cu fructe</td>
+                    </tr>
+                    <tr>
+                        <th>🍳 Cină</th>
+                        <td>Pizza mică</td>
+                    </tr>
+                </table>
+            </div>
+
+            <section class="mt-5 p-4" style="background: #f8f9fa; border-radius: 15px; text-align: center;">
+                <h3 style="font-family: 'Fredoka One', cursive; color: #66BB6A;">🥗 Politica noastră alimentară</h3>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <i class="fas fa-leaf fa-2x" style="color: #66BB6A;"></i>
+                        <p class="mt-2"><strong>Ingrediente proaspete</strong><br>de sezon, de la furnizori locali</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="fas fa-apple-alt fa-2x" style="color: #66BB6A;"></i>
+                        <p class="mt-2"><strong>Meniuri create de nutriționist</strong><br>echilibrat și adaptat vârstei
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="fas fa-exclamation-triangle fa-2x" style="color: #66BB6A;"></i>
+                        <p class="mt-2"><strong>Alergeni marcați</strong><br>informații disponibile la cerere</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <img src="img/logo/img2.png" alt="Logo" height="40">
+                    <p class="mt-3">Grădinița Voioșel – educație cu bucurie</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Linkuri rapide</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Acasă</a></li>
+                        <li><a href="programs.html">Programe</a></li>
+                        <li><a href="team.html">Echipa</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="menu.html">Meniu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact</h5>
+                    <p><i class="fas fa-phone me-2"></i> 0722 123 456</p>
+                    <p><i class="fas fa-envelope me-2"></i> contact@voiosel.ro</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Str. Bucuriei nr. 10, Cahul</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 pt-3 border-top border-secondary">
+                <p>&copy; 2026 Grădinița Voioșel. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn-back-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
